@@ -34,7 +34,7 @@ Note: if the application does not support multiple languages, you need to config
 
 ## Add your AppLovin SDK Key
 Go to your Project Settings. Select Info, click on one of the rows of Custom iOS Properties and click the + to add a new row. The key of the new row key should be AppLovinSdkKey and the value.
-```App
+```
 <key>AppLovinSdkKey</key>
 	<string>get your applovin sdk key from applovin dash board</string>
 ```
