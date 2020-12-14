@@ -7,11 +7,13 @@ pod "YumiMediationSDK"
 
 If you want integrate more third-party ad networks:
 warning: 
-Bytedance and AppLovin no longer support i386 architecture, enter the pod instructions separately in podfile.
+Bytedance, Admob, GDT and AppLovin no longer support i386 architecture, enter the pod instructions separately in podfile.
 ```ruby
-pod "YumiMediationAdapters", :subspecs => ['AdColony','AdMob','Baidu','Chartboost','Domob','Facebook','GDT','InMobi','IronSource','Unity','Vungle','Mintegral','OneWay','AtmosplayAds','TapjoySDK','InneractiveAdSDK','PubNative']
+pod "YumiMediationAdapters", :subspecs => ['AdColony','Baidu','Chartboost','Domob','Facebook','InMobi','IronSource','Unity','Vungle','Mintegral','OneWay','AtmosplayAds','TapjoySDK','InneractiveAdSDK','PubNative']
 pod "YumiMediationAdapterBytedance"
 pod "YumiMediationAdapterAppLovin"
+pod "YumiMediationAdapterGDT"
+pod "YumiMediationAdapterAdmob"
 ```
 Then run the followings at command line interface:
 
